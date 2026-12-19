@@ -1,4 +1,4 @@
-# Shadow-wave-height (TIDIVIEWS)
+# Shadow-based Method for Wave Height Estimation (TIDIVIEWS)
 
 MATLAB tool for estimating significant wave height (Hs) of non-breaking waves from oblique UAV or fixed-camera imagery, using wave-induced shadows. No ground control points are needed.
 
