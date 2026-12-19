@@ -66,4 +66,4 @@ The default factors are empirical and might require site-specific calibration.
 
 ## Citation
 
-Ngene, T. C. et al. (2026). [Paper title]. [Journal].
+Ngene, T. C. et al. (2026). 
