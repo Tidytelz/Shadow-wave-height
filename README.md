@@ -57,8 +57,8 @@ For each frame, the shadow is segmented in the ROI and its minor axis converted 
 ## Calibration factor k
 
 | Option | k |
-|---|---|
-| `"default"` | 1 below 2°, 2/3 from 2° to 3.9°, 1/3 above 3.9° (depression angle) |
+
+| `"default"` | 1 below 2°, 2/3 from 2° to 3.9°, 1/3 above 3.9° (depression angle is calculated automatically) |
 | `"mira"` | 0.25 above 3.9° (calibrated at Praia de Mira, Portugal; held-out MAPE 14.0%), default otherwise |
 | `"manual"` | Your own value, e.g. `k=0.30` |
 
@@ -66,4 +66,4 @@ The default factors are empirical and might require site-specific calibration.
 
 ## Citation
 
-Ngene, T. C. et al. (2026). 
+Ngene et al. (2026)
